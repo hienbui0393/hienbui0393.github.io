@@ -195,9 +195,10 @@ ul.task-list li input[type="checkbox"] {
 <div class="grid">
 <div class="g-col-12 g-col-md-8">
 <div style="font-size:1.65rem; line-height:1.25; margin-bottom:2.2rem;">
-<p>Data Analyst | Turning complex data into practical decisions</p>
+<p>Business &amp; Operations Analytics</p>
 </div>
-<p>M.S. Data Science graduate with a B.A. in Economics and 3 years of project management experience. I use SQL, Power BI, Python, and statistical analysis to build dashboards and decision-support tools from multi-source data.</p>
+<p>I use SQL, Excel, Power BI, and Python to answer questions about performance and demand. My background combines an M.S. in Data Science from Drew University with three years of managing creative production projects.</p>
+<p>At BadClay Studio, I tracked budgets of $6,000 to $55,000 and coordinated 25 artists across four teams. I managed up to four projects at once, adjusting assignments as priorities changed and helping the studio deliver <strong>about 95% of projects on time</strong>.</p>
 <p><a href="./resume.html" class="btn btn-primary">View Resume</a> <a href="https://www.linkedin.com/in/hien-bui-6273b010a/" class="btn btn-outline-secondary" target="_blank">LinkedIn</a> <a href="https://github.com/hienbui0393" class="btn btn-outline-secondary" target="_blank">GitHub</a></p>
 </div>
 <div class="g-col-12 g-col-md-4" style="display:flex; justify-content:center; align-items:flex-start;">
@@ -206,39 +207,37 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="selected-projects" class="level2">
 <h2 class="anchored" data-anchor-id="selected-projects">Selected Projects</h2>
-<section id="predicting-emergency-department-demand" class="level3">
-<h3 class="anchored" data-anchor-id="predicting-emergency-department-demand">Predicting Emergency Department Demand</h3>
-<p>Built an end-to-end healthcare analytics and forecasting project for New York facility-county ED demand. Used Oracle SQL to prepare a county-quarter analytical dataset, Power BI for stakeholder reporting, and Python to compare forecasting benchmarks with tuned XGBoost. Previous-quarter persistence achieved the best 2024 holdout performance (<strong>MAE 1,253; WAPE 3.36%</strong>). Deployed the forecasting workflow as a Flask application on Render.</p>
-<p><strong>Tools:</strong> Oracle SQL, Power BI, DAX, Python, Pandas, Scikit-learn, XGBoost, SHAP, Flask, Render<br>
+<section id="new-york-emergency-department-demand-analytics" class="level3">
+<h3 class="anchored" data-anchor-id="new-york-emergency-department-demand-analytics">New York Emergency Department Demand Analytics</h3>
+<p>How well can last quarter’s emergency department visit rate predict next quarter’s demand? I compared four forecasting methods in Python. Using the previous quarter’s rate produced the lowest error on the 2024 test data, with a <strong>weighted absolute percentage error of 3.36%</strong>.</p>
+<p>I used Oracle SQL to combine hospital visit, census, weather, and geographic data for <strong>57 New York counties</strong>. I validated the joins and calculated quarterly and annual changes across 1,536 records. The Power BI dashboard shows where visit rates rose and how they varied by season from 2018 to 2024. The Flask app lets users explore forecasts by county.</p>
+<p><strong>Tools</strong> · Oracle SQL, Power BI, DAX, Python, Flask<br>
 <a href="projects/predicting-emergency-department-demand.html">View Project</a> | <a href="videos/projects/ed-demand/ed-demand-powerbi-demo.mp4" target="_blank">Power BI Demo</a> | <a href="videos/projects/ed-demand/ed-demand-app-demo.mp4" target="_blank">App Demo</a> | <a href="https://ny-quarterly-ed-demand-app.onrender.com/" target="_blank">Live App</a></p>
 </section>
 <section id="tmdb-movie-recommender" class="level3">
 <h3 class="anchored" data-anchor-id="tmdb-movie-recommender">TMDB Movie Recommender</h3>
-<p>Built a content-based recommendation system for 5,000 TMDB movies using plot summaries, genres, keywords, directors, and leading cast. Applied TF-IDF and cosine similarity to rank related titles; <strong>90% of top-10 recommendations shared at least one genre</strong> across 100 sampled movies. Deployed the interactive workflow as a Streamlit application on Render.</p>
-<p><strong>Tools:</strong> Python, Pandas, Scikit-learn, TF-IDF, Streamlit, Render<br>
+<p>I built an app that suggests similar films from a catalog of 5,000 movies using plot summaries, genres, keywords, directors, and cast. Across 100 sample movies, <strong>90% of the top 10 recommendations shared at least one genre</strong> with the selected film.</p>
+<p><strong>Tools</strong> · Python, pandas, scikit-learn, TF-IDF, cosine similarity, Streamlit<br>
 <a href="projects/movie-recommender.html">View Project</a> | <a href="videos/projects/movie-recommender/movie-recommender-app-demo.mp4" target="_blank">App Demo</a> | <a href="https://tmdb-movie-recommender-app.onrender.com/" target="_blank">Live App</a></p>
 </section>
 <section id="news-headline-topic-modeling" class="level3">
 <h3 class="anchored" data-anchor-id="news-headline-topic-modeling">News Headline Topic Modeling</h3>
-<p>Built a semantic topic-modeling pipeline for 996 ABC News headlines using SentenceTransformer embeddings, t-SNE, HDBSCAN, c-TF-IDF, and MMR. Reduced an initial fragmented 29-cluster solution to <strong>6 better-supported topics</strong>, then trained a Linear SVM for live headline assignment (<strong>CV Macro F1 0.846</strong>). Deployed the interactive workflow as a Streamlit application on Render.</p>
-<p><strong>Tools:</strong> Python, SentenceTransformers, Scikit-learn, t-SNE, HDBSCAN, c-TF-IDF, MMR, Streamlit, Render<br>
+<p>I grouped 996 ABC News headlines into <strong>six topics</strong> and trained a classifier to assign new headlines to those topics. The model achieved a <strong>macro F1 score of 0.846</strong> in cross-validation. Users can enter a headline in the app to see its predicted topic.</p>
+<p><strong>Tools</strong> · Python, SentenceTransformers, HDBSCAN, linear SVM, Streamlit<br>
 <a href="projects/news-headline-topic-modeling.html">View Project</a> | <a href="videos/projects/news-headline-topic-modeling/news-topic-app-demo.mp4" target="_blank">App Demo</a> | <a href="https://news-topic-app.onrender.com/" target="_blank">Live App</a></p>
 </section>
 </section>
-<section id="technical-skills" class="level2">
-<h2 class="anchored" data-anchor-id="technical-skills">Technical Skills</h2>
+<section id="skills" class="level2">
+<h2 class="anchored" data-anchor-id="skills">Skills</h2>
 <ul>
-<li><strong>Programming:</strong> Python, SQL, R</li>
-<li><strong>Data analysis and databases:</strong> Pandas, NumPy, Polars, MySQL, Excel</li>
-<li><strong>Machine learning and statistics:</strong> Scikit-learn, XGBoost, regression, classification, clustering, forecasting, SHAP</li>
-<li><strong>NLP and recommender systems:</strong> SentenceTransformers, TF-IDF, cosine similarity, topic modeling, HDBSCAN, MMR</li>
-<li><strong>Visualization and reporting:</strong> Power BI, Tableau, Plotly, Matplotlib, Quarto</li>
-<li><strong>Development and deployment:</strong> Jupyter Notebook, VS Code, Git, GitHub, Flask, Streamlit, Render</li>
+<li><strong>Reporting and dashboards</strong> — Excel (PivotTables, XLOOKUP, VLOOKUP), Power BI (Power Query, DAX), Tableau</li>
+<li><strong>Data analysis</strong> — SQL (Oracle, MySQL), Python (pandas, scikit-learn), R, data validation, forecasting</li>
+<li><strong>Project management</strong> — Budget tracking, staffing, scheduling, client communication, and progress reporting</li>
 </ul>
 </section>
 <section id="lets-connect" class="level2">
 <h2 class="anchored" data-anchor-id="lets-connect">Let’s Connect</h2>
-<p>I am seeking entry-level data analyst and BI opportunities where I can combine technical analysis, clear communication, and project-delivery experience.</p>
+<p>I’m based in Oakland, New Jersey, and interested in business analytics, operations analysis, and BI reporting roles in New Jersey or remotely in the U.S. I speak Vietnamese natively and English fluently.</p>
 <p><a href="https://www.linkedin.com/in/hien-bui-6273b010a/" class="btn btn-primary" target="_blank">Connect on LinkedIn</a></p>
 
 

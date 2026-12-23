@@ -179,28 +179,28 @@
     "href": "index.html",
     "title": "Hien Bui",
     "section": "",
-    "text": "Data Analyst | Turning complex data into practical decisions\n\nM.S. Data Science graduate with a B.A. in Economics and 3 years of project management experience. I use SQL, Power BI, Python, and statistical analysis to build dashboards and decision-support tools from multi-source data.\nView Resume LinkedIn GitHub"
+    "text": "Business & Operations Analytics\n\nI use SQL, Excel, Power BI, and Python to answer questions about performance and demand. My background combines an M.S. in Data Science from Drew University with three years of managing creative production projects.\nAt BadClay Studio, I tracked budgets of $6,000 to $55,000 and coordinated 25 artists across four teams. I managed up to four projects at once, adjusting assignments as priorities changed and helping the studio deliver about 95% of projects on time.\nView Resume LinkedIn GitHub"
   },
   {
     "objectID": "index.html#selected-projects",
     "href": "index.html#selected-projects",
     "title": "Hien Bui",
     "section": "Selected Projects",
-    "text": "Selected Projects\n\nPredicting Emergency Department Demand\nBuilt an end-to-end healthcare analytics and forecasting project for New York facility-county ED demand. Used Oracle SQL to prepare a county-quarter analytical dataset, Power BI for stakeholder reporting, and Python to compare forecasting benchmarks with tuned XGBoost. Previous-quarter persistence achieved the best 2024 holdout performance (MAE 1,253; WAPE 3.36%). Deployed the forecasting workflow as a Flask application on Render.\nTools: Oracle SQL, Power BI, DAX, Python, Pandas, Scikit-learn, XGBoost, SHAP, Flask, Render\nView Project | Power BI Demo | App Demo | Live App\n\n\nTMDB Movie Recommender\nBuilt a content-based recommendation system for 5,000 TMDB movies using plot summaries, genres, keywords, directors, and leading cast. Applied TF-IDF and cosine similarity to rank related titles; 90% of top-10 recommendations shared at least one genre across 100 sampled movies. Deployed the interactive workflow as a Streamlit application on Render.\nTools: Python, Pandas, Scikit-learn, TF-IDF, Streamlit, Render\nView Project | App Demo | Live App\n\n\nNews Headline Topic Modeling\nBuilt a semantic topic-modeling pipeline for 996 ABC News headlines using SentenceTransformer embeddings, t-SNE, HDBSCAN, c-TF-IDF, and MMR. Reduced an initial fragmented 29-cluster solution to 6 better-supported topics, then trained a Linear SVM for live headline assignment (CV Macro F1 0.846). Deployed the interactive workflow as a Streamlit application on Render.\nTools: Python, SentenceTransformers, Scikit-learn, t-SNE, HDBSCAN, c-TF-IDF, MMR, Streamlit, Render\nView Project | App Demo | Live App"
+    "text": "Selected Projects\n\nNew York Emergency Department Demand Analytics\nHow well can last quarter’s emergency department visit rate predict next quarter’s demand? I compared four forecasting methods in Python. Using the previous quarter’s rate produced the lowest error on the 2024 test data, with a weighted absolute percentage error of 3.36%.\nI used Oracle SQL to combine hospital visit, census, weather, and geographic data for 57 New York counties. I validated the joins and calculated quarterly and annual changes across 1,536 records. The Power BI dashboard shows where visit rates rose and how they varied by season from 2018 to 2024. The Flask app lets users explore forecasts by county.\nTools · Oracle SQL, Power BI, DAX, Python, Flask\nView Project | Power BI Demo | App Demo | Live App\n\n\nTMDB Movie Recommender\nI built an app that suggests similar films from a catalog of 5,000 movies using plot summaries, genres, keywords, directors, and cast. Across 100 sample movies, 90% of the top 10 recommendations shared at least one genre with the selected film.\nTools · Python, pandas, scikit-learn, TF-IDF, cosine similarity, Streamlit\nView Project | App Demo | Live App\n\n\nNews Headline Topic Modeling\nI grouped 996 ABC News headlines into six topics and trained a classifier to assign new headlines to those topics. The model achieved a macro F1 score of 0.846 in cross-validation. Users can enter a headline in the app to see its predicted topic.\nTools · Python, SentenceTransformers, HDBSCAN, linear SVM, Streamlit\nView Project | App Demo | Live App"
   },
   {
-    "objectID": "index.html#technical-skills",
-    "href": "index.html#technical-skills",
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
     "title": "Hien Bui",
-    "section": "Technical Skills",
-    "text": "Technical Skills\n\nProgramming: Python, SQL, R\nData analysis and databases: Pandas, NumPy, Polars, MySQL, Excel\nMachine learning and statistics: Scikit-learn, XGBoost, regression, classification, clustering, forecasting, SHAP\nNLP and recommender systems: SentenceTransformers, TF-IDF, cosine similarity, topic modeling, HDBSCAN, MMR\nVisualization and reporting: Power BI, Tableau, Plotly, Matplotlib, Quarto\nDevelopment and deployment: Jupyter Notebook, VS Code, Git, GitHub, Flask, Streamlit, Render"
+    "section": "Skills",
+    "text": "Skills\n\nReporting and dashboards — Excel (PivotTables, XLOOKUP, VLOOKUP), Power BI (Power Query, DAX), Tableau\nData analysis — SQL (Oracle, MySQL), Python (pandas, scikit-learn), R, data validation, forecasting\nProject management — Budget tracking, staffing, scheduling, client communication, and progress reporting"
   },
   {
     "objectID": "index.html#lets-connect",
     "href": "index.html#lets-connect",
     "title": "Hien Bui",
     "section": "Let’s Connect",
-    "text": "Let’s Connect\nI am seeking entry-level data analyst and BI opportunities where I can combine technical analysis, clear communication, and project-delivery experience.\nConnect on LinkedIn"
+    "text": "Let’s Connect\nI’m based in Oakland, New Jersey, and interested in business analytics, operations analysis, and BI reporting roles in New Jersey or remotely in the U.S. I speak Vietnamese natively and English fluently.\nConnect on LinkedIn"
   },
   {
     "objectID": "contact.html",
