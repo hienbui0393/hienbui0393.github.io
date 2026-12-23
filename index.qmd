@@ -8,10 +8,12 @@ toc: false
 ::: {.g-col-12 .g-col-md-8}
 
 <div style="font-size:1.65rem; line-height:1.25; margin-bottom:2.2rem;">
-Data Analyst | Turning complex data into practical decisions
+Business & Operations Analytics
 </div>
 
-M.S. Data Science graduate with a B.A. in Economics and 3 years of project management experience. I use SQL, Power BI, Python, and statistical analysis to build dashboards and decision-support tools from multi-source data.
+I use SQL, Excel, Power BI, and Python to answer questions about performance and demand. My background combines an M.S. in Data Science from Drew University with three years of managing creative production projects.
+
+At BadClay Studio, I tracked budgets of \$6,000 to \$55,000 and coordinated 25 artists across four teams. I managed up to four projects at once, adjusting assignments as priorities changed and helping the studio deliver **about 95% of projects on time**.
 
 [View Resume](resume.qmd){.btn .btn-primary}
 [LinkedIn](https://www.linkedin.com/in/hien-bui-6273b010a/){.btn .btn-outline-secondary target="_blank"}
@@ -31,38 +33,37 @@ M.S. Data Science graduate with a B.A. in Economics and 3 years of project manag
 
 ## Selected Projects
 
-### Predicting Emergency Department Demand
+### New York Emergency Department Demand Analytics
 
-Built an end-to-end healthcare analytics and forecasting project for New York facility-county ED demand. Used Oracle SQL to prepare a county-quarter analytical dataset, Power BI for stakeholder reporting, and Python to compare forecasting benchmarks with tuned XGBoost. Previous-quarter persistence achieved the best 2024 holdout performance (**MAE 1,253; WAPE 3.36%**). Deployed the forecasting workflow as a Flask application on Render.
+How well can last quarter’s emergency department visit rate predict next quarter’s demand? I compared four forecasting methods in Python. Using the previous quarter’s rate produced the lowest error on the 2024 test data, with a **weighted absolute percentage error of 3.36%**.
 
-**Tools:** Oracle SQL, Power BI, DAX, Python, Pandas, Scikit-learn, XGBoost, SHAP, Flask, Render  
+I used Oracle SQL to combine hospital visit, census, weather, and geographic data for **57 New York counties**. I validated the joins and calculated quarterly and annual changes across 1,536 records. The Power BI dashboard shows where visit rates rose and how they varied by season from 2018 to 2024. The Flask app lets users explore forecasts by county.
+
+**Tools** · Oracle SQL, Power BI, DAX, Python, Flask  
 [View Project](projects/predicting-emergency-department-demand.html) | [Power BI Demo](videos/projects/ed-demand/ed-demand-powerbi-demo.mp4){target="_blank"} | [App Demo](videos/projects/ed-demand/ed-demand-app-demo.mp4){target="_blank"} | [Live App](https://ny-quarterly-ed-demand-app.onrender.com/){target="_blank"}
 
 ### TMDB Movie Recommender
 
-Built a content-based recommendation system for 5,000 TMDB movies using plot summaries, genres, keywords, directors, and leading cast. Applied TF-IDF and cosine similarity to rank related titles; **90% of top-10 recommendations shared at least one genre** across 100 sampled movies. Deployed the interactive workflow as a Streamlit application on Render.
+I built an app that suggests similar films from a catalog of 5,000 movies using plot summaries, genres, keywords, directors, and cast. Across 100 sample movies, **90% of the top 10 recommendations shared at least one genre** with the selected film.
 
-**Tools:** Python, Pandas, Scikit-learn, TF-IDF, Streamlit, Render  
+**Tools** · Python, pandas, scikit-learn, TF-IDF, cosine similarity, Streamlit  
 [View Project](projects/movie-recommender.html) | [App Demo](videos/projects/movie-recommender/movie-recommender-app-demo.mp4){target="_blank"} | [Live App](https://tmdb-movie-recommender-app.onrender.com/){target="_blank"}
 
 ### News Headline Topic Modeling
 
-Built a semantic topic-modeling pipeline for 996 ABC News headlines using SentenceTransformer embeddings, t-SNE, HDBSCAN, c-TF-IDF, and MMR. Reduced an initial fragmented 29-cluster solution to **6 better-supported topics**, then trained a Linear SVM for live headline assignment (**CV Macro F1 0.846**). Deployed the interactive workflow as a Streamlit application on Render.
+I grouped 996 ABC News headlines into **six topics** and trained a classifier to assign new headlines to those topics. The model achieved a **macro F1 score of 0.846** in cross-validation. Users can enter a headline in the app to see its predicted topic.
 
-**Tools:** Python, SentenceTransformers, Scikit-learn, t-SNE, HDBSCAN, c-TF-IDF, MMR, Streamlit, Render  
+**Tools** · Python, SentenceTransformers, HDBSCAN, linear SVM, Streamlit  
 [View Project](projects/news-headline-topic-modeling.html) | [App Demo](videos/projects/news-headline-topic-modeling/news-topic-app-demo.mp4){target="_blank"} | [Live App](https://news-topic-app.onrender.com/){target="_blank"}
 
-## Technical Skills
+## Skills
 
-- **Programming:** Python, SQL, R
-- **Data analysis and databases:** Pandas, NumPy, Polars, MySQL, Excel
-- **Machine learning and statistics:** Scikit-learn, XGBoost, regression, classification, clustering, forecasting, SHAP
-- **NLP and recommender systems:** SentenceTransformers, TF-IDF, cosine similarity, topic modeling, HDBSCAN, MMR
-- **Visualization and reporting:** Power BI, Tableau, Plotly, Matplotlib, Quarto
-- **Development and deployment:** Jupyter Notebook, VS Code, Git, GitHub, Flask, Streamlit, Render
+- **Reporting and dashboards** — Excel (PivotTables, XLOOKUP, VLOOKUP), Power BI (Power Query, DAX), Tableau
+- **Data analysis** — SQL (Oracle, MySQL), Python (pandas, scikit-learn), R, data validation, forecasting
+- **Project management** — Budget tracking, staffing, scheduling, client communication, and progress reporting
 
 ## Let's Connect
 
-I am seeking entry-level data analyst and BI opportunities where I can combine technical analysis, clear communication, and project-delivery experience.
+I’m based in Oakland, New Jersey, and interested in business analytics, operations analysis, and BI reporting roles in New Jersey or remotely in the U.S. I speak Vietnamese natively and English fluently.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/hien-bui-6273b010a/){.btn .btn-primary target="_blank"}
